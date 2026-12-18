@@ -65,4 +65,4 @@ Retrieval found the right passage for the Pidgin question about desk hours, but 
 
 The qualitative judgements were AI-assisted. Four synthetic voice tests preserved the key facts. Real accents and background noise need separate testing. Use fictional details and consented recordings only. The runtime temporarily caches audio.
 
-**Oghenetega Agadagba** · Generative AI with Hugging Face · The Incubator Hub
+Generative AI with Hugging Face · The Incubator Hub
