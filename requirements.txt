@@ -1,0 +1,14 @@
+torch==2.14.1
+transformers==5.24.1
+gradio==6.33.0
+scikit-learn==1.6.1
+scipy==1.16.3
+soundfile==0.14.0
+numpy==2.4.6
+pandas==2.2.3
+accelerate==1.16.0
+safetensors==0.8.0
+fastapi==0.165.0
+uvicorn==0.55.0
+requests==2.34.2
+matplotlib==3.10.0
